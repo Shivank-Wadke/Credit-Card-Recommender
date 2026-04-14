@@ -1,0 +1,64 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h1>Welcome to <span class="gradient-text">CredGenix</span></h1>
+    <p>Get personalized credit card recommendations powered by AI. Simply enter your cards and purchase details, and we'll help you maximize your rewards.</p>
+
+    <div class="container">
+        <h2>Credit Card Recommendation</h2>
+        
+        <!-- Input for Available Credit Cards -->
+        <input type="text" id="creditCards" placeholder="Enter available credit cards">
+
+        <!-- Input for Product Category -->
+        <input type="text" id="category" placeholder="Enter product category">
+
+        <!-- ✅ Missing Input: E-commerce Website -->
+        <input type="text" id="store" placeholder="Enter e-commerce store (e.g. Amazon, Flipkart)">
+
+        <!-- Get Recommendation Button -->
+        <button id="getRecommendation">Get Recommendation</button>
+        
+        <!-- Display Recommendation -->
+        <p id="recommendation"></p>
+    </div>
+
+    <script>
+        document.getElementById("getRecommendation").addEventListener("click", function() {
+            let creditCards = document.getElementById("creditCards").value.trim();
+            let category = document.getElementById("category").value.trim();
+            let store = document.getElementById("store").value.trim();  // ✅ Capture store input
+        
+            if (!creditCards || !category || !store) {
+                document.getElementById("recommendation").innerText = "Please enter all fields!";
+                return;
+            }
+        
+            fetch("{% url 'get_recommendation' %}", {
+    method: "POST",
+    headers: {
+        "Content-Type": "application/json",
+        "X-CSRFToken": "{{ csrf_token }}"
+    },
+    body: JSON.stringify({
+        credit_cards: creditCards, // from the credit card input
+        category: category, // from the category input
+        ecommerce_site: store // from the store input
+    })
+})
+.then(response => response.json())
+.then(data => {
+    if (data.recommendation) {
+        document.getElementById("recommendation").innerText = data.recommendation;
+    } else if (data.error) {
+        document.getElementById("recommendation").innerText = "Error: " + data.error;
+    }
+})
+.catch(error => {
+    console.error("Error fetching recommendation:", error);
+    document.getElementById("recommendation").innerText = "Failed to fetch recommendation.";
+});
+
+        });
+    </script>
+{% endblock %}

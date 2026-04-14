@@ -1,0 +1,819 @@
+/* Global Styles */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Navbar Styling */
+nav {
+    background: white; /* White Navbar */
+    padding: 15px 0;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Navbar Brand (CredGenix) */
+.brand {
+    font-size: 22px;
+    font-weight: bold;
+    color: black; /* Brand name in black */
+    margin-left: 30px;
+    margin-right: auto;
+    padding-left: 20px;
+}
+
+/* Navbar List */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+
+/* Navbar Items */
+nav ul li {
+    margin: 0 15px;
+}
+
+/* Text Colors for Navbar Links */
+nav ul li a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+/* Welcome Section */
+h1 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Gradient Text */
+.gradient-text {
+    background: linear-gradient(135deg, #001f3f, #004080);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+}
+
+/* Home - Red Text */
+nav ul li a.home {
+    color: #ff0000;
+}
+
+/* About Us - Light Pink Text */
+nav ul li a.about {
+    color: #ff69b4;
+}
+
+/* Expense - Blue Text */
+nav ul li a.expense {
+    color: #0099ff;
+}
+
+/* Cards - Green Text */
+nav ul li a.cards {
+    color: #2e8b57;
+}
+
+/* Darker Hover Effect */
+nav ul li a.home:hover {
+    color: #b30000; /* Dark Red */
+}
+
+nav ul li a.about:hover {
+    color: #d14784; /* Dark Pink */
+}
+
+nav ul li a.expense:hover {
+    color: #0066cc; /* Darker Blue */
+}
+
+nav ul li a.cards:hover {
+    color: #1e6b40; /* Darker Green */
+}
+
+/* Main Container */
+.container {
+    margin-top: 80px;
+    padding: 20px;
+    max-width: 600px;
+    background: white;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 30px;
+}
+
+/* Input Fields */
+input[type="text"] {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    background: #f0f0f0;
+    box-shadow: inset 3px 3px 8px rgba(0, 0, 0, 0.1), inset -3px -3px 8px rgba(255, 255, 255, 0.7);
+    font-size: 16px;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    background: #ffffff;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Buttons */
+button {
+    background: linear-gradient(135deg, #4e54c8, #8f94fb);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 10px;
+    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #6a70ff, #9ca3ff);
+    box-shadow: 3px 3px 12px rgba(0, 0, 0, 0.3);
+}
+
+
+#recommendation {
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 15px;
+    background: #e3f2fd;
+    padding: 10px;
+    border-radius: 10px;
+    display: inline-block;
+    box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.1);
+    
+    height: max-content;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+    }
+}
+
+/* Welcome Section */
+.welcome-box {
+    font-family: 'Poppins', sans-serif; /* Modern, clean font */
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Gradient Text for "CredGenix" */
+.gradient-text {
+    background: linear-gradient(135deg, #001f3f, #004080);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+}
+
+/* Welcome Paragraph */
+.welcome-box p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.5;
+}
+/* Welcome Paragraph Styling */
+.welcome-box p {
+    font-family: 'Roboto', sans-serif; /* Sleek, professional font */
+    font-size: 18px;
+    color: #444;
+    line-height: 1.6;
+    font-weight: 400;
+}
+/* Hide the default file input */
+.file-input {
+    display: none;
+}
+
+/* Custom File Upload Button */
+.custom-file-label {
+    display: inline-block;
+    background: linear-gradient(135deg, #4CAF50, #2E7D32); /* Green gradient */
+    color: white;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.custom-file-label:hover {
+    background: linear-gradient(135deg, #388E3C, #1B5E20); /* Darker green on hover */
+    box-shadow: 3px 3px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Display selected file name */
+.file-name {
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+}
+
+.about-container {
+    text-align: center;
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.brand-gradient {
+    background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.feature-item {
+    text-align: center;
+    max-width: 250px;
+}
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.feature-item h3 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+.feature-item p {
+    font-size: 14px;
+    color: #666;
+}
+.about-container {
+    max-width: 95%; /* Increased width to fit all features */
+    margin: 40px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Features Section - Horizontal Layout */
+.features-container {
+    display: flex;
+    justify-content: space-between; /* Distribute items evenly */
+    align-items: center;
+    margin-top: 30px;
+    padding: 20px;
+    flex-wrap: nowrap; /* Ensure all features stay in a single row */
+    gap: 30px;
+    overflow-x: auto; /* Prevents breaking if screen is too small */
+}
+
+.feature-box {
+    flex: 1;
+    min-width: 280px; /* Minimum width to ensure proper spacing */
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.feature-box h3 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+}
+
+.feature-box p {
+    font-size: 15px;
+    color: #555;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .features-container {
+        flex-wrap: nowrap; /* Prevent wrapping on smaller screens */
+        overflow-x: auto; /* Enable horizontal scrolling if needed */
+    }
+}
+.card-container {
+    display: flex;
+    justify-content: space-between; /* Distributes cards evenly across the container */
+    margin-top: 20px;
+    flex-wrap: nowrap;  /* Prevent cards from wrapping onto the next line */
+    overflow-x: auto;  /* Allows horizontal scrolling if the container is too small */
+}
+
+.card {
+    padding: 20px;
+    border-radius: 10px;
+    width: 230px;  /* Adjusted width of each card */
+    margin: 0 15px; /* Increased margin between cards for spacing */
+    text-align: center;
+    flex-shrink: 0;  /* Prevents the card from shrinking */
+}
+
+.card-block {
+    border: 2px solid #ae2a2a;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.blue {
+    background-color: #1E90FF;
+    color: white;
+}
+
+.lightblue {
+    background-color: #c432ac;
+    color: white;
+}
+
+.gold {
+    background-color: #d7c34f;
+    color: black;
+}
+
+.gray {
+    background-color: #30ac27;
+    color: white;
+}
+
+.annual-fee {
+    font-weight: bold;
+    margin-top: 10px;
+    color: black;
+}
+/* Style for the container that holds the saved cards */
+.saved-cards-container {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
+}
+
+/* Style for the heading of the saved cards */
+.saved-cards-container h4 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Style for the list of saved cards */
+.saved-cards-list {
+    display: flex;
+    flex-wrap: wrap;  /* Allows cards to wrap in smaller containers */
+    justify-content: space-evenly;  /* Distributes cards evenly */
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Style for each individual saved card item */
+.saved-card-item {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);  /* Adds a soft shadow to cards */
+    width: 220px;  /* Fixed width for saved card items */
+    text-align: center; /* Center-aligns the content */
+    font-size: 16px;
+    color: #333;
+    border: 1px solid #ddd; /* Light border around the card */
+    transition: transform 0.2s ease-in-out;  /* Smooth scale effect on hover */
+}
+
+.saved-card-item:hover {
+    transform: scale(1.05);  /* Slight zoom-in effect when hovering */
+}
+
+/* Style for the empty state message */
+.empty-state {
+    text-align: center;
+    font-size: 16px;
+    color: #888;
+    margin-top: 20px;
+}
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container for the entire page */
+.container {
+    width: 80%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Title Styling */
+h2 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Form styling */
+form {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Input Field Styling */
+input[type="text"] {
+    width: 80%;
+    max-width: 600px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    background-color: #f8f8f8;
+}
+
+/* Submit Button Styling */
+button {
+    width: 80%;
+    max-width: 600px;
+    padding: 12px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Saved Cards Section */
+.saved-cards-container {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.saved-cards-container h4 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Styling for each saved card */
+.saved-cards-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Each individual card styling */
+.saved-card-item {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 220px;
+    text-align: center;
+    font-size: 16px;
+    color: #333;
+    border: 1px solid #ddd;
+    transition: transform 0.2s ease-in-out;
+}
+
+.saved-card-item:hover {
+    transform: scale(1.05);
+}
+
+/* Empty state styling for when no cards are saved */
+.empty-state {
+    text-align: center;
+    font-size: 16px;
+    color: #888;
+    margin-top: 20px;
+}
+
+/* Styling for the card name entered by the user */
+.saved-card-item p {
+    font-weight: bold;
+    color: #007bff;
+    font-size: 18px;
+}
+
+/* Adjusting form and cards for responsiveness */
+@media (max-width: 768px) {
+    .saved-cards-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .saved-card-item {
+        width: 100%;
+        max-width: 300px;
+        margin-bottom: 15px;
+    }
+}
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffcccb, #f0f8ff); /* Gradient background with soft pink and light blue */
+    margin: 0;
+    padding: 0;
+    min-height: 100vh; /* Ensure it covers the full height */
+}
+
+/* Container for the entire page */
+.container {
+    width: 80%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #ffffff;  /* White background for the container */
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;  /* Center-align all text */
+}
+
+/* Title Styling */
+h1.title {
+    font-size: 36px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Add a gradient background and card-like styling for each card section */
+.card-container {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 20px; /* Adding space between cards */
+    margin-top: 20px;
+}
+
+/* Card styles */
+.card {
+    background: #f7f7f7;
+    border-radius: 10px;
+    padding: 20px;
+    width: 200px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05); /* Slight zoom effect on hover */
+}
+
+.card h2 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+.card p {
+    font-size: 14px;
+    color: #0c0c0c;
+}
+
+.card .annual-fee {
+    font-size: 16px;
+    font-weight: bold;
+    color: #311e0e; /* Highlighted annual fee color */
+}
+
+/* Additional styles for user input form */
+form {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center-align the form elements */
+}
+
+form input {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    padding: 10px 20px;
+    background-color: #1e88e5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #1565c0;
+}
+
+/* Paragraph for saved cards (aligned centrally) */
+.saved-cards {
+    font-size: 16px;
+    text-align: center;
+    margin-top: 20px;
+    color: #333;
+}
+
+/* Styling for the saved card names */
+.saved-cards span {
+    font-weight: bold;
+    color: #2c3e50;
+    margin-right: 10px;
+}
+/* Navbar styles */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1e88e5; /* Navbar background color */
+    padding: 10px 0;
+    border-radius: 5px;  /* Round the corners of the navbar */
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border: 2px solid transparent; /* Default border */
+    border-radius: 5px; /* Round the corners of the links */
+    transition: border 0.3s ease, background-color 0.3s ease;
+}
+
+/* Border for navbar links on hover */
+.navbar a:hover {
+    background-color: #1565c0; /* Darker blue background on hover */
+    border: 2px solid white; /* Add border when hovered */
+}
+
+/* Active link styling (optional) */
+.navbar a.active {
+    background-color: #0d47a1; /* Darker background for active link */
+    border: 2px solid #ffffff;
+}
+
+/* Navbar styles */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1e88e5; /* Navbar background color */
+    padding: 10px 0;
+    border-radius: 5px;  /* Round the corners of the navbar */
+}
+
+/* Navbar Links */
+.navbar a {
+    color: #1e88e5; /* Blue text */
+    text-decoration: none;
+    margin: 0 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #ffffff; /* Light background for each link */
+    border-radius: 5px; /* Round the corners of the links */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Light shadow for depth */
+    transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease, border 0.3s ease;
+    border: 3px solid transparent; /* No border initially */
+    outline: none; /* Remove outline */
+}
+
+/* Colorful glowing box on hover */
+.navbar a:hover {
+    background-color: #e3f2fd; /* Light blue background on hover */
+    color: #1565c0; /* Darker blue text */
+    transform: translateY(-5px); /* Slight upward movement */
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2); /* Stronger shadow on hover */
+    border-color: #ff4081; /* Pink color border on hover */
+    box-shadow: 0 0 10px rgba(255, 64, 129, 0.6); /* Glowing effect with pink color */
+}
+
+/* Active link styling (optional) */
+.navbar a.active {
+    background-color: #0d47a1; /* Darker blue background */
+    color: #ffffff; /* White text */
+    border: 2px solid #ffffff;
+}
+
+/* Add a "moving" effect to the navbar */
+.navbar {
+    position: relative;
+    animation: moveNavbar 3s ease-in-out infinite;
+}
+
+/* Animation for navbar background */
+@keyframes moveNavbar {
+    0% {
+        background-color: #1e88e5; /* Starting color */
+    }
+    50% {
+        background-color: #1565c0; /* Midpoint color */
+    }
+    100% {
+        background-color: #1e88e5; /* Back to initial color */
+    }
+}
+.blue {
+    background-color: #1E90FF;
+    color: white;
+}
+
+.lightblue {
+    background-color: #c432ac;
+    color: white;
+}
+
+.gold {
+    background-color: #d7c34f;
+    color: black;
+}
+
+.gray {
+    background-color: #30ac27;
+    color: white;
+}
